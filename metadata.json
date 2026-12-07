@@ -1,0 +1,6 @@
+{
+  "name": "Mzansi Low Ride 3D",
+  "description": "Open-world 3D driving, e-hailing, and on-foot exploration across Mamelodi and Pretoria East with stance car customization, procedural Kwaito & Amapiano 3D spatial audio, game-file saves, Google Search local intel, and Omni Flash video reels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
